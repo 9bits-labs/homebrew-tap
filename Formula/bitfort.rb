@@ -1,25 +1,25 @@
 class Bitfort < Formula
   desc "Encrypted project secrets, injected at run time"
   homepage "https://bitfort.dev"
-  version "0.6.0"
+  version "0.6.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/9bits-labs/bitfort/releases/download/v0.6.0/bitfort-aarch64-apple-darwin.tar.xz"
-      sha256 "2112ac5754333917a7c99c4bda47bc12a53150064724c8c7ba438a126e507600"
+      url "https://github.com/9bits-labs/bitfort/releases/download/v0.6.1/bitfort-aarch64-apple-darwin.tar.xz"
+      sha256 "2a4cb83dbac2e584ca5d9657f972565732a5216f6e7edd7319315d14186e63fa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/9bits-labs/bitfort/releases/download/v0.6.0/bitfort-x86_64-apple-darwin.tar.xz"
-      sha256 "03c7da15fc56338453bfb5e8f33317562a9be7a84905ad610a56119f90165069"
+      url "https://github.com/9bits-labs/bitfort/releases/download/v0.6.1/bitfort-x86_64-apple-darwin.tar.xz"
+      sha256 "94dfcba4fe3b90dcfa880758b42a73a03ca352908962b318aedaa4f82ac62d24"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/9bits-labs/bitfort/releases/download/v0.6.0/bitfort-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "99973b0ed2353b38b61f839062c9bf0e543bea389196a67bae6fe937644790d2"
+      url "https://github.com/9bits-labs/bitfort/releases/download/v0.6.1/bitfort-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "5789a16454854af9e091519baa633f7a79ff66dc1564e8426fe36e59cb7811cb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/9bits-labs/bitfort/releases/download/v0.6.0/bitfort-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "d3e2b2daef552c30a857d56ccfc7108b13cc93b20c41d84bd12444d27a662d11"
+      url "https://github.com/9bits-labs/bitfort/releases/download/v0.6.1/bitfort-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "63a995ef806005ecd3ce136dea2424aaf8e1354abc41874287f604bbe96c9e08"
     end
   end
   license "Apache-2.0"
